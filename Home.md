@@ -23,6 +23,10 @@ QResent reprezinta o aplicatie web ce faciliteaza verificarea prezenței în cad
 
 [Document organizare](https://github.com/andreeadiana01/QResent/blob/master/QResent%20-%20Digitalizarea%20sistemului%20de%20prezenta.pdf)
 
+## Coding style
+
+[JavaScript Coding Style](https://javascript.info/coding-style)
+
 ## Resurse folosite
 
 * [Laboratoare PW](https://ocw.cs.pub.ro/courses/pw)
