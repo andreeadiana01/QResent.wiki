@@ -21,6 +21,6 @@ QResent reprezinta o aplicatie web ce faciliteaza verificarea prezenței în cad
 
 ## Document organizare
 
-[Document organizare]("files/QResent - Digitalizarea sistemului de prezenta.pdf" "Document organizare PDF")
+[Document organizare](files/QResent\ -\ Digitalizarea\ sistemului\ de\ prezenta.pdf "Document organizare PDF")
 
 
