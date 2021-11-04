@@ -21,6 +21,18 @@ QResent reprezinta o aplicatie web ce faciliteaza verificarea prezenței în cad
 
 ## Document organizare
 
-[Document organizare](files/QResent\ -\ Digitalizarea\ sistemului\ de\ prezenta.pdf "Document organizare PDF")
+[Document organizare](https://github.com/andreeadiana01/QResent/blob/master/QResent%20-%20Digitalizarea%20sistemului%20de%20prezenta.pdf)
+
+## Resurse folosite
+
+* [Laboratoare PW](https://ocw.cs.pub.ro/courses/pw)
+*
+
+## Imagine arhitecturala
+TODO
+
+## Milestones
+TODO
+
 
 
