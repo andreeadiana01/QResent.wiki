@@ -32,11 +32,11 @@ QResent reprezinta o aplicatie web ce faciliteaza verificarea prezenței în cad
 * [Laboratoare PW](https://ocw.cs.pub.ro/courses/pw)
 
 ## Milestones
-Saptamana 3 - **Alegerea tehnologiilor folosite, impartirea taskurilor**
-Saptamana 4 - **Instalare npm + nodejs, mongoDB, setup-ul proiectului, realizarea bazei de date etc.**
-Saptamana 5 - **Realizarea schemei pentru flow-ul aplicatiei, login pentru administratori / studenti etc.**
-Saptamana 6 - **Inregistrarea profesorilor in aplicatie / Crearea DashBoard-ului / Generarea codului QR etc.**
-Saptamana 7 - **Realizarea documentatiei**
+* Saptamana 3 - Alegerea tehnologiilor folosite, impartirea taskurilor
+* Saptamana 4 - Instalare npm + nodejs, mongoDB, setup-ul proiectului, realizarea bazei de date etc.
+* Saptamana 5 - Realizarea schemei pentru flow-ul aplicatiei, login pentru administratori / studenti etc.
+* Saptamana 6 - Inregistrarea profesorilor in aplicatie / Crearea DashBoard-ului / Generarea codului QR etc.
+* Saptamana 7 - Realizarea documentatiei
 
 
 
